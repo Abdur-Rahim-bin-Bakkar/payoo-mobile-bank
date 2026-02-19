@@ -23,7 +23,9 @@ function setBalance(amount) {
 }
 
 
-function showOnly(id) {
+function showOnly(id,idForborder) {
+
+    //for hidden section 
     let addmoney = getElement('addmoney');
     let cashout = getElement('cashout');
     let transfer = getElement('transfer')
@@ -39,8 +41,8 @@ function showOnly(id) {
     historyContainer.classList.add('hidden')
 
     let show = getElement(id);
-    show.classList.remove('hidden')
-    console.log(id)
+    show.classList.toggle('hidden')
+
 }
 
 
@@ -71,4 +73,10 @@ function historyAdd(bank, infor, time,balance) {
 
     hitoryCardContainer.append(div)
 }
-// function bonousHis()
+
+
+
+// function addBorder(id){
+//     let element = getElement(id);
+//     element.style.border = '1px solid '
+// }

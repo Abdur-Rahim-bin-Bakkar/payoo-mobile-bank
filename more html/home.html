@@ -28,7 +28,7 @@
             font-family: "Outfit", sans-serif;
         }
 
-        .borderby {
+        .click {
             border: 15px solid cadetblue;
         }
     </style>
@@ -56,8 +56,8 @@
         <p class=" text-[#08080882] my-5">Enjoy easy and convenient financial services with us. Cashout charge is low
             and </p>
 
-        <div id="cashoutbtn" class="grid grid-cols-3 gap-4">
-            <div onclick="showOnly('addmoney')" id="addmoneybtn"
+        <div id="cashoutbtn" onclick="addBorder('cashoutbtn')" class="grid grid-cols-3 gap-4">
+            <div onclick="showOnly('addmoney','addmoneybtn')" id="addmoneybtn"
                 class="w-full p-5 border border-[#0808083e] rounded-xl">
                 <img src="../assets/opt-1.png" alt="" class="mx-auto mb-2">
                 <p class="text-center text-[14px] text-[#080808ba]">Add Mony</p>
@@ -85,7 +85,7 @@
         </div>
     </main>
 
-    <section id="addmoney" class="w-11/12 mx-auto hidden">
+    <section id="addmoney" class="w-11/12 mx-auto ">
         <h1 class="text-[18px] font-bold">Add Money</h1>
         <div class="card bg-base-100 w-100 mx-auto mt-4 p-3 rounded-2xl shadow">
             <div class="card-body">
@@ -95,8 +95,14 @@
                     </label>
                     <select name="" id="bankSelect" class="select rounded-full my-2 bg-[#F4F5F7] border-none">
                         <option value="Select A Bank  " disabled selected>Select A Bank</option>
-                        <option value="modimoti">Modimoti</option>
-                        <option value="brack">brack</option>
+                        <option value="IFIC">IFIC</option>
+                        <option value="Islami Bank">Islami Bank</option>
+                        <option value="BASIC Bank">BASIC Bank</option>
+                        <option value="Modhumoti bank">Modhumoti bank</option>
+                        <option value="Sammilito Islami Bank">Sammilito Islami Bank</option>
+                        <option value="Bangladesh Development Bank">Bangladesh Development Bank</option>
+                        <option value="Rupali Bank">Rupali Bank</option>
+                        <option value="Sonali Bank">Sonali Bank</option>
                     </select>
                     <label class="label text-[16px] text-neutral/70 font-medium">Bank Account Number</label>
 
@@ -179,10 +185,17 @@
                     <label class="label text-[16px] text-neutral/70 font-medium">
                         Select To Pay
                     </label>
-                    <select name="" id="bankSelectToPay" class="select rounded-full my-2 bg-[#F4F5F7] border-none">
+                    </label>
+                    <select name="" id="bankSelect" class="select rounded-full my-2 bg-[#F4F5F7] border-none">
                         <option value="faka" disabled selected>Select A Bank</option>
-                        <option value="modimoti">Modimoti</option>
-                        <option value="brack">brack</option>
+                        <option value="IFIC">IFIC</option>
+                        <option value="Islami Bank">Islami Bank</option>
+                        <option value="BASIC Bank">BASIC Bank</option>
+                        <option value="Modhumoti bank">Modhumoti bank</option>
+                        <option value="Sammilito Islami Bank">Sammilito Islami Bank</option>
+                        <option value="Bangladesh Development Bank">Bangladesh Development Bank</option>
+                        <option value="Rupali Bank">Rupali Bank</option>
+                        <option value="Sonali Bank">Sonali Bank</option>
                     </select>
                     <label class="label text-[16px] text-neutral/70 font-medium">Bank Account Number</label>
 
@@ -201,11 +214,11 @@
         </div>
     </section>
 
-    <section id="History-container" class="w-10/12 mx-auto py-5">
-        <headet class="flex justify-between mb-8">
+    <section id="History-container" class="w-10/12 mx-auto py-5 hidden">
+        <header class="flex justify-between mb-8">
             <h1 class="text-[18px] font-bold">Transaction History</h1>
             <p class="text-[#0808087e] text-sm">View All</p>
-        </headet>
+        </header>
         <div id="history-card-container" class=" space-y-4">
             <div class="card bg-base-100 p-3 flex-row items-center justify-between ">
                 <div class="flex flex-row gap-5 items-center">

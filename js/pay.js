@@ -1,5 +1,5 @@
 getElement('paybtn').addEventListener("click", function(e){
-    const bank = getValueFormInput('bankSelectToPay');
+    const bank = getValueFormInput('bankSelect');
     if(bank === 'faka'){
         alert('first select a bank');
         return;
